@@ -1,0 +1,6 @@
+{
+  "name": "סטודיו דיגיטל – אתרים שמביאים לקוחות",
+  "description": "בניית דפי נחיתה ואתרי תדמית מהירים ומותאמים לנייד לעסקים קטנים, מוכנים תוך 48 שעות עם חיבור ישיר לוואטסאפ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
